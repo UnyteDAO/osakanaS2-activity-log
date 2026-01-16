@@ -114,8 +114,8 @@ export const ANNUAL_ACTIVITIES: MonthData[] = [
       { date: "2025/08/13", dateColor: "red", name: "SNS分科会 第2回", totalParticipants: 4, participants: ["きゅ〜ちゃん", "ukishima", "ゆうぎり", "maiP"] },
       { date: "2025/08/19", dateColor: "black", name: "リワード分科会 第4回", totalParticipants: 5, participants: ["きゅ〜ちゃん", "Ken", "Tyche", "ukishima", "小池"] },
       { date: "2025/08/21", dateColor: "black", name: "定例ミーティング、オンライン歓迎会", totalParticipants: 6, participants: ["Tyche", "Ken", "RYU", "きゅ〜ちゃん", "ukishima", "maiP"] },
-      { date: "2025/08/25", dateColor: "red", name: "WEB3地方創生サミット2025 出展／登壇／ミートアップ", totalParticipants: 4, participants: ["くまさん", "ポタくん", "kazootaku", "maiP"] },
-      { date: "2025/08/25", dateColor: "red", name: "DAO夏祭り登壇／ミートアップ", totalParticipants: 3, participants: ["kazootaku", "くまさん", "maiP"] },
+      { date: "2025/08/25", dateColor: "red", name: "WEB3地方創生サミット2025 出展／登壇／ミートアップ", totalParticipants: 4, participants: ["くまさん", "ポタくん", "kazuootaku", "maiP"] },
+      { date: "2025/08/25", dateColor: "red", name: "DAO夏祭り登壇／ミートアップ", totalParticipants: 3, participants: ["kazuootaku", "くまさん", "maiP"] },
       { date: "2025/08/26", dateColor: "black", name: "SNS分科会 第3回", totalParticipants: 5, participants: ["きゅ〜ちゃん", "ゆうぎり", "Ken", "Tyche", "ukishima"] },
       { date: "2025/08/28", dateColor: "black", name: "定例ミーティング", totalParticipants: 10, participants: ["Tyche", "Ken", "RYU", "きゅ〜ちゃん", "ukishima", "shimo", "Uwaizmi.eth", "maiP", "daigan", "ゆうぎり"] },
       { date: "2025/08/28", dateColor: "black", name: "オンライン歓迎会", totalParticipants: 7, participants: ["maiP", "MMB鯨井", "Romy163", "うしくん", "きゅ〜ちゃん", "ゆうぎり", "小池"] },
@@ -127,7 +127,7 @@ export const ANNUAL_ACTIVITIES: MonthData[] = [
     records: [
       { date: "2025/09/02", dateColor: "black", name: "RIZE3x 展示", totalParticipants: 1, participants: ["ken nakamori"] },
       { date: "2025/09/04", dateColor: "black", name: "定例ミーティング", totalParticipants: 6, participants: ["Tyche", "Ken", "RYU", "ukishima", "maiP", "きゅ〜ちゃん"] },
-      { date: "2025/09/07", dateColor: "red", name: "長崎一生さんによる陸上養殖を学ぶ会（オンライン）", totalParticipants: 3, participants: ["くまさん", "maiP", "kazootaku"] },
+      { date: "2025/09/07", dateColor: "red", name: "長崎一生さんによる陸上養殖を学ぶ会（オンライン）", totalParticipants: 3, participants: ["くまさん", "maiP", "kazuootaku"] },
       { date: "2025/09/09", dateColor: "black", name: "CEATEC事前取材対応", totalParticipants: 1, participants: ["maiP"] },
       { date: "2025/09/10", dateColor: "black", name: "SNS分科会 エキストラ開催", totalParticipants: 3, participants: ["maiP", "きゅ〜ちゃん", "Ken"] },
       { date: "2025/09/11", dateColor: "black", name: "定例ミーティング", totalParticipants: 8, participants: ["daigan", "Tyche", "Uwaizmi.eth", "Ken", "ukishima", "maiP", "Ken", "きゅ〜ちゃん"] },
@@ -150,7 +150,7 @@ export const ANNUAL_ACTIVITIES: MonthData[] = [
       { date: "2025/10/15", dateColor: "black", name: "CEATEC／プレゼン", totalParticipants: 3, participants: ["Uwaizmi.eth", "maiP", "takuya"] },
       { date: "2025/10/16", dateColor: "black", name: "定例ミーティング", totalParticipants: 7, participants: ["daigan", "Ken", "shimo", "Tyche", "ukishima", "小池", "きゅ〜ちゃん"] },
       { date: "2025/10/16", dateColor: "black", name: "CEATEC／プレゼン／懇親会", totalParticipants: 4, participants: ["maiP", "ゆうぎり", "うしくん", "takuya"] },
-      { date: "2025/10/17", dateColor: "black", name: "CEATEC／プレゼン", totalParticipants: 5, participants: ["doidoi", "maiP", "MMB鯨井", "kazootaku", "takuya"] },
+      { date: "2025/10/17", dateColor: "black", name: "CEATEC／プレゼン", totalParticipants: 5, participants: ["doidoi", "maiP", "MMB鯨井", "kazuootaku", "takuya"] },
       { date: "2025/10/17", dateColor: "black", name: "魚ん町マルシェミーティング", totalParticipants: 4, participants: ["Nobuaki Tanaka", "きゅ〜ちゃん", "小池", "けいたん"] },
       { date: "2025/10/23", dateColor: "black", name: "定例ミーティング", totalParticipants: 10, participants: ["daigan", "Ken", "Teraoka", "maiP", "shimo", "Tyche", "くまさん", "morimorisensei", "うしくん", "きゅ〜ちゃん"] },
       { date: "2025/10/30", dateColor: "black", name: "定例ミーティング", totalParticipants: 10, participants: ["RYU", "Nobuaki Tanaka", "ひでさん", "小池", "daigan", "shimo", "Ken", "maiP", "Tyche", "きゅ〜ちゃん"] },
@@ -169,14 +169,14 @@ export const ANNUAL_ACTIVITIES: MonthData[] = [
       { date: "2025/11/18", dateColor: "black", name: "RX DAO登壇", totalParticipants: 1, participants: ["maiP"] },
       { date: "2025/11/20", dateColor: "black", name: "定例ミーティング、オンライン歓迎会", totalParticipants: 9, participants: ["ken nakamori", "morimorisensei", "RYU", "shimo", "daigan", "くまさん", "maiP", "Tyche", "Ken"] },
       { date: "2025/11/27", dateColor: "black", name: "定例ミーティング", totalParticipants: 9, participants: ["ken nakamori", "morimorisensei", "RYU", "shimo", "daigan", "くまさん", "maiP", "Tyche", "Ken"] },
-      { date: "2025/11/29", dateColor: "black", name: "オフ会・プレゼン発表（長崎友輪家 忘年会）", totalParticipants: 4, participants: ["くまさん", "maiP", "morimorisensei", "kazootaku"] },
+      { date: "2025/11/29", dateColor: "black", name: "オフ会・プレゼン発表（長崎友輪家 忘年会）", totalParticipants: 4, participants: ["くまさん", "maiP", "morimorisensei", "kazuootaku"] },
       { date: "2025/11/30", dateColor: "black", name: "", totalParticipants: 0, participants: [] }
     ]
   },
   {
     monthName: "2025年12月",
     records: [
-      { date: "2025/12/01", dateColor: "red", name: "ブルーバーガー事前ミーティング", totalParticipants: 2, participants: ["maiP", "きゅ〜ちゃん"] },
+      { date: "2025/12/01", dateColor: "red", name: "ブルーバーバー事前ミーティング", totalParticipants: 2, participants: ["maiP", "きゅ〜ちゃん"] },
       { date: "2025/12/02", dateColor: "black", name: "くにづくりミーティング", totalParticipants: 4, participants: ["maiP", "Tyche", "Ken", "きゅ〜ちゃん"] },
       { date: "2025/12/04", dateColor: "black", name: "定例ミーティング", totalParticipants: 15, participants: ["maiP", "shimo", "うしくん", "ゆうぎり", "りこち", "ティラ", "daigan", "くまさん", "大紬にゃん", "歴史艦ラビィ", "Tyche", "Ken", "きゅ〜ちゃん", "MIST", "RYU"] },
       { date: "2025/12/09", dateColor: "black", name: "くにづくりミーティング", totalParticipants: 4, participants: ["maiP", "Ken", "きゅ〜ちゃん", "Tyche"] },
@@ -184,8 +184,8 @@ export const ANNUAL_ACTIVITIES: MonthData[] = [
       { date: "2025/12/11", dateColor: "black", name: "定例ミーティング", totalParticipants: 11, participants: ["きゅ〜ちゃん", "Ken", "maiP", "RYU", "Tyche", "うしくん", "くまさん", "ゆうぎり", "ティラ", "ずんだ", "daigan"] },
       { date: "2025/12/11", dateColor: "black", name: "くにづくりミーティング", totalParticipants: 11, participants: ["きゅ〜ちゃん", "Ken", "maiP", "RYU", "Tyche", "うしくん", "くまさん", "ゆうぎり", "ティラ", "ずんだ", "daigan"] },
       { date: "2025/12/18", dateColor: "black", name: "「勝浦ブルーバーガー」セッション", totalParticipants: 7, participants: ["maiP", "きゅ〜ちゃん", "ティラ", "Tyche", "RR", "RYU", "ゆうぎり"] },
-      { date: "2025/12/18", dateColor: "black", name: "定例ミーティング", totalParticipants: 13, participants: ["きゅ〜ちゃん", "daigan", "Ken", "maiP", "morimorisensei", "Tyche", "Uwaizmi.eth", "ずんだ", "りこち", "ティラ", "大紬にゃん", "kazootaku", "綿麻きぬ"] },
-      { date: "2025/12/18", dateColor: "black", name: "オンライン歓迎会", totalParticipants: 7, participants: ["kazootaku", "maiP", "Nobuaki Tanaka", "きゅ〜ちゃん", "ずんだ", "りこち", "綿麻きぬ"] },
+      { date: "2025/12/18", dateColor: "black", name: "定例ミーティング", totalParticipants: 13, participants: ["きゅ〜ちゃん", "daigan", "Ken", "maiP", "morimorisensei", "Tyche", "Uwaizmi.eth", "ずんだ", "りこち", "ティラ", "大紬にゃん", "kazuootaku", "綿麻きぬ"] },
+      { date: "2025/12/18", dateColor: "black", name: "オンライン歓迎会", totalParticipants: 7, participants: ["kazuootaku", "maiP", "Nobuaki Tanaka", "きゅ〜ちゃん", "ずんだ", "りこち", "綿麻きぬ"] },
       { date: "2025/12/20", dateColor: "blue", name: "ソーシャル Innovation EXPO 2025 Winter～Locanet（ロカネット）～", totalParticipants: 4, participants: ["maiP", "ひでさん", "きゅ〜ちゃん", "RYU"] }
     ]
   }
