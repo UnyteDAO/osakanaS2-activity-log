@@ -91,48 +91,30 @@
         return `hsl(${h}, ${s}%, ${l}%)`;
       };
 
-      // 2025 Holidays & Observed Holidays in Japan
-      const HOLIDAYS_2025 = [
-        "2025/01/01", // 元日
-        "2025/01/13", // 成人の日
-        "2025/02/11", // 建国記念の日
-        "2025/02/23", // 天皇誕生日
-        "2025/02/24", // 振替休日
-        "2025/03/20", // 春分の日
-        "2025/04/29", // 昭和の日
-        "2025/05/03", // 憲法記念日
-        "2025/05/04", // みどりの日
-        "2025/05/05", // こどもの日
-        "2025/05/06", // 振替休日
-        "2025/07/21", // 海の日
-        "2025/08/11", // 山の日
-        "2025/09/15", // 敬老の日
-        "2025/09/23", // 秋分の日
-        "2025/10/13", // スポーツの日
-        "2025/11/03", // 文化の日
-        "2025/11/23", // 勤労感謝の日
-        "2025/11/24", // 振替休日
+      // Holidays & Observed Holidays in Japan
+      const HOLIDAYS = [
+        "2025/01/01", "2025/01/13", "2025/02/11", "2025/02/23", "2025/02/24", 
+        "2025/03/20", "2025/04/29", "2025/05/03", "2025/05/04", "2025/05/05", 
+        "2025/05/06", "2025/07/21", "2025/08/11", "2025/09/15", "2025/09/23", 
+        "2025/10/13", "2025/11/03", "2025/11/23", "2025/11/24",
+        "2026/01/01", "2026/01/12"
       ];
 
       const getDateColorClass = (dateString) => {
-        // Parse "YYYY/MM/DD" manually to avoid UTC conversion issues
         const parts = dateString.split('/');
         const year = parseInt(parts[0], 10);
-        const month = parseInt(parts[1], 10) - 1; // JS Month is 0-indexed
+        const month = parseInt(parts[1], 10) - 1;
         const dayOfMonth = parseInt(parts[2], 10);
         
         const date = new Date(year, month, dayOfMonth);
-        const day = date.getDay(); // 0 = Sunday, 6 = Saturday
-        const isHoliday = HOLIDAYS_2025.includes(dateString);
+        const day = date.getDay();
+        const isHoliday = HOLIDAYS.includes(dateString);
 
         if (isHoliday || day === 0) {
-          // Sunday or Holiday -> Red
           return 'text-red-600';
         } else if (day === 6) {
-          // Saturday -> Blue
           return 'text-blue-600';
         } else {
-          // Weekday -> Black
           return 'text-[#1A1A1A]';
         }
       };
@@ -317,13 +299,27 @@
             { date: "2025/12/02", name: "くにづくりミーティング", totalParticipants: 4, participants: ["maiP", "Tyche", "Ken", "きゅ〜ちゃん"] },
             { date: "2025/12/04", name: "定例ミーティング", totalParticipants: 15, participants: ["maiP", "shimo", "うしくん", "ゆうぎり", "りこち", "ティラ", "daigan", "くまさん", "大紬にゃん", "歴史艦ラビィ", "Tyche", "Ken", "きゅ〜ちゃん", "MIST", "RYU"] },
             { date: "2025/12/09", name: "くにづくりミーティング", totalParticipants: 4, participants: ["maiP", "Ken", "きゅ〜ちゃん", "Tyche"] },
-            { date: "2025/12/11", name: "「おさかな学園」PJ ミーティング", totalParticipants: 8, participants: ["ゆうぎり", "うしくん", "ずんだ", "gruppetto", "りこち", "わたあめ子", "maiP", "きゅ〜ちゃん"] },
+            { date: "2025/12/11", name: "「おさかな学園」PJ ミーティング", totalParticipants: 8, participants: ["ゆうぎり", "うしくん", "ずんだ", "gruppetto", "りこち", "わたあめ子/さくらこ", "maiP", "きゅ〜ちゃん"] },
             { date: "2025/12/11", name: "定例ミーティング", totalParticipants: 11, participants: ["きゅ〜ちゃん", "Ken", "maiP", "RYU", "Tyche", "うしくん", "くまさん", "ゆうぎり", "ティラ", "ずんだ", "daigan"] },
             { date: "2025/12/11", name: "くにづくりミーティング", totalParticipants: 11, participants: ["きゅ〜ちゃん", "Ken", "maiP", "RYU", "Tyche", "うしくん", "くまさん", "ゆうぎり", "ティラ", "ずんだ", "daigan"] },
             { date: "2025/12/18", name: "「勝浦ブルーバーガー」セッション", totalParticipants: 7, participants: ["maiP", "きゅ〜ちゃん", "ティラ", "Tyche", "RR", "RYU", "ゆうぎり"] },
             { date: "2025/12/18", name: "定例ミーティング", totalParticipants: 13, participants: ["きゅ〜ちゃん", "daigan", "Ken", "maiP", "morimorisensei", "Tyche", "Uwaizmi.eth", "ずんだ", "りこち", "ティラ", "大紬にゃん", "kazuootaku", "綿麻きぬ"] },
             { date: "2025/12/18", name: "オンライン歓迎会", totalParticipants: 7, participants: ["kazuootaku", "maiP", "Nobuaki Tanaka", "きゅ〜ちゃん", "ずんだ", "りこち", "綿麻きぬ"] },
-            { date: "2025/12/20", name: "ソーシャル Innovation EXPO 2025 Winter～Locanet（ロカネット）～", totalParticipants: 4, participants: ["maiP", "ひでさん", "きゅ〜ちゃん", "RYU"] }
+            { date: "2025/12/20", name: "ソーシャル Innovation EXPO 2025 Winter～Locanet（ロカネット）～", totalParticipants: 4, participants: ["maiP", "ひでさん", "きゅ〜ちゃん", "RYU"] },
+            { date: "2025/12/25", name: "定例ミーティング", totalParticipants: 8, participants: ["きゅ〜ちゃん", "Ken", "daigan", "maiP", "morimorisensei", "くまさん", "松本", "RYU"] }
+          ]
+        },
+        {
+          monthName: "2026年1月",
+          records: [
+            { date: "2026/01/08", name: "定例ミーティング", totalParticipants: 10, participants: ["きゅ〜ちゃん", "daigan", "Ken", "maiP", "morimorisensei", "RYU", "shimo", "くまさん", "ひでさん", "kazuootaku"] },
+            { date: "2026/01/15", name: "定例ミーティング", totalParticipants: 9, participants: ["きゅ〜ちゃん", "daigan", "Ken", "ken nakamori", "maiP", "morimorisensei", "RYU", "くまさん", "ティラ"] },
+            { date: "2026/01/16", name: "おさかな学園 先生リハーサル", totalParticipants: 8, participants: ["ずんだ", "歴史艦ラビィ", "maiP", "ゆうぎり", "Nobuaki Tanaka", "小池", "わたあめ子/さくらこ", "りこち"] },
+            { date: "2026/01/22", name: "定例ミーティング", totalParticipants: 9, participants: ["きゅ〜ちゃん", "daigan", "Ken", "ken nakamori", "maiP", "shimo", "くまさん", "ティラ", "小池"] },
+            { date: "2026/01/23", name: "おさかな学園 1日目 / 入学式", totalParticipants: 15, participants: ["ずんだ", "りこち", "雑学院桜子", "三好なおみ", "サユリ＝ミナヅキ", "maiP", "きゅ〜ちゃん", "gruppetto", "星辰まひな", "ゆうぎり", "うしくん", "Harry", "ひでさん", "大紬にゃん", "わたあめ子/さくらこ"] },
+            { date: "2026/01/24", name: "おさかな学園 2日目", totalParticipants: 14, participants: ["Nobuaki Tanaka", "maiP", "ひでさん", "大紬にゃん", "Harry", "サユリ＝ミナヅキ", "雑学院桜子", "三好なおみ", "ずんだ", "りこち", "gruppetto", "ゆうぎり", "うしくん", "わたあめ子/さくらこ"] },
+            { date: "2026/01/25", name: "おさかな学園 3日目 / 卒業式", totalParticipants: 16, participants: ["小池", "歴史艦ラビィ", "大紬にゃん", "サユリ＝ミナヅキ", "雑学院桜子", "三好なおみ", "星辰まひな", "ひでさん", "Harry", "maiP", "gruppetto", "わたあめ子/さくらこ", "うしくん", "ずんだ", "りこち", "ゆうぎり"] },
+            { date: "2026/01/29", name: "定例ミーティング / Season2 修了式", totalParticipants: 0, participants: [] }
           ]
         }
       ];
