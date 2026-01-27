@@ -37,7 +37,7 @@ const App: React.FC = () => {
           The image is positioned to the right to keep the character visible on all screen sizes.
         */}
         <img 
-          src="./header.png" 
+          src="/header.png" 
           alt="おさかなだお長崎 Season 2 Header" 
           className="w-full h-full object-cover object-[80%_center] md:object-right"
         />
