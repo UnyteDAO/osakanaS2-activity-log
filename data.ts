@@ -35,5 +35,7 @@ export const ANNUAL_ACTIVITIES: MonthData[] = [
       { date: "2025/04/03", dateColor: "black", name: "定例ミーティング", totalParticipants: 7, participants: ["maiP", "izawa", "Tyche", "RYU", "そーま (tqe)", "松本", "ken nakamori"] },
       { date: "2025/04/08", dateColor: "black", name: "くにづくりミーティング", totalParticipants: 8, participants: ["izawa", "maiP", "Tyche", "Ken", "RYU", "RR", "takuya", "とーや"] },
       { date: "2025/04/10", dateColor: "black", name: "定例ミーティング", totalParticipants: 11, participants: ["ken nakamori", "Ken", "maiP", "小池", "Uwaizmi.eth", "とーや", "そーま (tqe)", "takuya", "RYU", "クボイ", "izawa"] },
-      { date: "2025/04/15", dateColor: "black", name: "くにづくりミーティング", totalParticipants: 4, participants: ["izawa", "maiP", "Ken", "そーま (tqe)"] },
-      { date:
+      { date: "2025/04/15", dateColor: "black", name: "くにづくりミーティング", totalParticipants: 4, participants: ["izawa", "maiP", "Ken", "そーま (tqe)"] }
+    ]
+  }
+];
